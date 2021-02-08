@@ -1,4 +1,4 @@
-# 남여주 예약 도구 ver 1.1 업데이트
+# 남여주 예약 도구
 
 
 어디서인가 구글링해온 이미지를 활용했기 때문에 상업적 이용이 불가합니다.
@@ -7,9 +7,9 @@
 
 ### 반드시 사용 방법 페이지의 주의 사항을 읽고 진행해주시기 바랍니다.
 
-[ver 1.1 다운로드](https://github.com/young-yeon/reservation-namyeoju/raw/master/App.zip)
+## [**Ver 1.1 다운로드**(링크)](https://github.com/young-yeon/reservation-namyeoju/raw/master/App.zip)
 
----
+
 
 1. 사용 방법: https://github.com/young-yeon/reservation-namyeoju/wiki/사용-방법
 2. 동작 원리: https://github.com/young-yeon/reservation-namyeoju/wiki/원리
