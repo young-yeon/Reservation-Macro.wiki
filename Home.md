@@ -7,7 +7,7 @@
 
 ### 반드시 사용 방법 페이지의 주의 사항을 읽고 진행해주시기 바랍니다.
 
-## [**Ver 1.1 다운로드**(링크)](https://github.com/young-yeon/reservation-namyeoju/raw/master/App.zip)
+## [**Ver 1.1 다운로드** (링크)](https://github.com/young-yeon/reservation-namyeoju/raw/master/App.zip)
 
 
 
