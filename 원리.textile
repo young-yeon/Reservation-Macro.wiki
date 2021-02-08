@@ -1,4 +1,4 @@
-[back to home](https://github.com/young-yeon/reservation-namyeoju/wiki)
+"back to home":https://github.com/young-yeon/reservation-namyeoju/wiki
 
 부하가 많은 서버는 표준 시간보다 느리게 흐른다.
 따라서 로컬타임이나 별도로 시간을 구하는 라이브러리 등을 찾아봤자 특정 서버에서는 그보다 시간이 늦다.
