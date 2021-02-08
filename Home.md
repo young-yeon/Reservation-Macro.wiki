@@ -7,4 +7,4 @@
 ---
 
 
-기타 동작 원리 등은 https://github.com/young-yeon/reservation-namyeoju/wiki/%EC%9B%90%EB%A6%AC 등 확인
+1. 기타 동작 원리: https://github.com/young-yeon/reservation-namyeoju/wiki/%EC%9B%90%EB%A6%AC
