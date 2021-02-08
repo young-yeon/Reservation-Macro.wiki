@@ -9,4 +9,4 @@
 ---
 
 1. 사용 방법: https://github.com/young-yeon/reservation-namyeoju/wiki/사용-방법
-2. 기타 동작 원리: https://github.com/young-yeon/reservation-namyeoju/wiki/동작원리
+2. 동작 원리: https://github.com/young-yeon/reservation-namyeoju/wiki/원리
