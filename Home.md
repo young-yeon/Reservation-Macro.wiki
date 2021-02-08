@@ -5,7 +5,9 @@
 
 매크로의 사용 자체는 불법이 아니며, 매크로를 활용해 금전적인 이득을 얻고자 시도하였을 경우 법에 저촉될 수 있습니다.
 
-다운로드 링크(app.exe를 실행시켜 주시면 됨미당): https://github.com/young-yeon/reservation-namyeoju/raw/master/App.zip
+### 반드시 사용 방법 페이지의 주의 사항을 읽고 진행해주시기 바랍니다.
+
+다운로드 링크: https://github.com/young-yeon/reservation-namyeoju/raw/master/App.zip
 ---
 
 1. 사용 방법: https://github.com/young-yeon/reservation-namyeoju/wiki/사용-방법
