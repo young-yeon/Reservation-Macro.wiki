@@ -1,2 +1,2 @@
 - 프로그램 Ver 1.1 [다운로드(zip)](https://github.com/young-yeon/reservation-namyeoju/raw/master/App.zip)
-- 최신 Chrome Driver [다운로드(url)](https://chromedriver.chromium.org/downloads)
+- 최신 Chrome Driver [다운로드(웹페이지)](https://chromedriver.chromium.org/downloads)
