@@ -6,3 +6,5 @@
 다운로드 링크(app.exe를 실행시켜 주시면 됨미당): https://github.com/young-yeon/reservation-namyeoju/raw/master/App.zip
 ---
 
+
+기타 동작 원리 등은 https://github.com/young-yeon/reservation-namyeoju/wiki/%EC%9B%90%EB%A6%AC 등 확인
